@@ -11,8 +11,5 @@ Python, Pandas, NumPy, Scikit-Learn, Phik, Matplotlib, Seaborn, Joblib
 git clone <ссылка-на-репозиторий>
 cd <название-папки-проекта>
 
-Установите необходимые зависимости:
-pip install -r requirements.txt
-
 Запустите Jupyter Notebook для просмотра пошагового хода исследования:
 jupyter notebook
